@@ -222,7 +222,7 @@ export default function Chat({ isDemo }) {
               </div>
             </section>
           ) : (
-            <section className="messages flex flex-col gap-[26px]" aria-label="Conversation">
+            <section className="messages flex flex-col gap-6.5" aria-label="Conversation">
               {messages.map((message) => {
                 if (message.role === "user") {
                   return <article key={message.id} className="user-message"><span className="sr-only">You: </span>{message.content}</article>;
